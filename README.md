@@ -1,2 +1,2 @@
 # FutureCut
-FutureCut for Windows: topic to finished vertical vieo. https://futurecut.pages.dev
+FutureCut for Windows: from a topic to a finished vertical clip. https://futurecut.pages.dev
